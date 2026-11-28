@@ -10,6 +10,13 @@ For the letter K, I used a box cutter, a spanner and a threaded metal rod.
 
 To replicate the rounded shape of the letter P, I used a crinkle cutter and a box cutter.
 
+#Photoshop
+
+Afterwards I took each letter and put it into a B&W mode to make the form blend more smoothly. I also added a grain filter.
+
+![The letter V after the Photoshop edit](v.png)
+![The letter K after the Photoshop edit](k.png)
+![The letter P after the Photoshop edit](p.png)
 
 
 
