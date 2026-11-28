@@ -1,18 +1,14 @@
+![A metal bracket and a spanner arranged to form the letter V](v-raw.heic)
 
-# The Process
+I arranged a small wrench and a spanner to create the letter V.
 
-![A metal bracket and a spanner bolted together to form the letter V]](v-raw.heic)
+![A box cutter, a spanner and a threaded metal rod arranged into the letter K](k-raw.heic)
 
-I arranged the letter V using a small wrench and a spanner.
+For the letter K, I used a box cutter, a spanner and a threaded metal rod.
 
-![A box cutter, a spanner, and a threaded metal rod arranged into the letter K]](k-raw.heic)
+![A utility knife and a potato peeler arranged to form the letter P](p-raw.heic)
 
-For the letter K I used a box cutter, a spanner and a random metal rod. 
-
-![A utility knife and a potato peeler arranged into the letter P]](p-raw.heic)
-
-To try and replicate the roundness of the letter P, I used a crinkle cutter and the box cutter.
-
+To replicate the rounded shape of the letter P, I used a crinkle cutter and a box cutter.
 
 
 
